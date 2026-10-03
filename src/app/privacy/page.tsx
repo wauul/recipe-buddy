@@ -15,7 +15,7 @@ export default function PrivacyPage() {
         {t('Recipe Buddy home')}
       </Link>
       <h1>{t('Privacy in the kitchen')}</h1>
-      <p className="privacy-date">{t('Updated September 30, 2026')}</p>
+      <p className="privacy-date">{t('Updated October 3, 2026')}</p>
       <p>
         {t(
           'Recipe Buddy keeps your recipe collection private until you choose to share a recipe with a friend. This page explains what information the app stores and how it is used.',
@@ -72,6 +72,13 @@ export default function PrivacyPage() {
             'When you save or prepare a recipe, its title, ingredients, methods and roast are sent to Groq to save English and French versions in the database. Kitchen contributions are translated once per language and reused. Saved originals stay intact. Google identity data and authentication tokens are never included.',
           )}
         </p>
+      </section>
+      <section aria-labelledby="privacy-extension" id="browser-extension">
+        <h2 id="privacy-extension">{t('Recipe Buddy browser extension')}</h2>
+        <p>{t('The extension reads recipe metadata on HTTPS pages locally to identify recipes and offer an Add to Recipe Buddy prompt. It does not record or retain your browsing history. Dismiss a suggestion or turn suggestions off in the extension popup; Chrome’s site-access settings can also limit where it runs.')}</p>
+        <p>{t('Only when you click Add does the extension send the selected page URL and available recipe title, image URL, servings, ingredients and instructions to Recipe Buddy. The app temporarily keeps the draft in this tab’s session storage during sign-in, removes the transfer from the address bar, and clears the draft after opening the editor. Nothing is saved to your account until you choose Save recipe. The saved recipe then follows the app practices described above, including optional features and saved recipe translations.')}</p>
+        <p>{t('The extension stores only its suggestions preference and chosen app address in Chrome’s local extension storage. It does not read passwords, authentication cookies, financial information, health information, location, contacts or private account tokens. It has no advertising or analytics SDK and does not sell recipe data or use it for advertising. Opening its popup may load a recipe image from the publisher without sending a referrer.')}</p>
+        <p>{t('You can remove local extension preferences by uninstalling the extension or clearing its storage. Clearing app session storage or closing the import tab discards a pending draft. Delete saved recipes in Recipe Buddy, or use the contact below to request account-data deletion. Recipe data is transferred only to provide the requested import and related Recipe Buddy features, never to data brokers or for credit or lending decisions.')}</p>
       </section>
       <section aria-labelledby="privacy-browser">
         <h2 id="privacy-browser">{t('On your device')}</h2>
