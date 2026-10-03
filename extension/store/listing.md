@@ -68,6 +68,6 @@ Complete structured imports do not require an AI extraction request. URL fallbac
 
 ## Submission status
 
-Prepared locally. No developer-dashboard upload or submission has been completed yet. Browser control must be available, the developer account must be registered, and the app import route and privacy disclosures must be live before submitting.
+Package, listing and store assets are ready. The app import route and extension privacy disclosures were deployed to https://recipe-buddy-wauul.vercel.app on October 3, 2026 (deployment dpl_9S9umBUdZewHtPFcTtf3UXfT3qjM). The live browser transfer populated the signed-in editor without saving a production recipe. No developer-dashboard upload or review submission has been completed: the signed-in developer account still requires its one-time $5 registration payment. The registration page is open in the Codex in-app browser for the account owner to complete.
 
 Official requirements: https://developer.chrome.com/docs/webstore/publish/ and https://developer.chrome.com/docs/webstore/images

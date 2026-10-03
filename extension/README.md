@@ -9,7 +9,7 @@ This Manifest V3 extension detects complete Recipe JSON-LD or Recipe microdata o
 3. Pin Recipe Buddy in Chrome's extensions menu. Reload any recipe tabs that were already open.
 4. Open a recipe website and click **Add to Recipe Buddy**. Sign in to the app if needed, review the populated recipe, and click **Save recipe**.
 
-The app's `/import` route must be deployed along with the extension before using the default live address. Until then, run the app locally and use **App connection** in the popup to set its address, for example `http://localhost:3000` (or the port printed by Next.js). This setting only changes the destination app; automatic detection still runs on HTTPS recipe websites.
+The default live app address supports extension imports as of October 3, 2026. For local development, use **App connection** in the popup to set its address, for example `http://localhost:3000` (or the port printed by Next.js). This setting only changes the destination app; automatic detection still runs on HTTPS recipe websites.
 
 ## Behavior and limitations
 
@@ -40,3 +40,7 @@ pnpm lint
 Use a recipe page to verify detection, dismissal, popup selection, suggestions on/off, metadata inserted after load, sign-in handoff, editor review, and saving. Test fixtures and a browser smoke-test script live in `extension/tests/`. The browser smoke test refuses any database except the isolated local `recipe_buddy_test` database on port 55432, creates a temporary chef, saves through the real API, verifies persistence and reload, then removes its own data. It never uses the production database. It requires a running local app against that test database and Playwright (or `PLAYWRIGHT_MODULE` pointing to a bundled runtime). `EXTENSION_TEST_BROWSER` can specify an extension-capable Chromium executable.
 
 Official references: [content scripts](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts), [activeTab](https://developer.chrome.com/docs/extensions/develop/concepts/activeTab), [Recipe metadata](https://schema.org/Recipe).
+
+## Chrome Web Store release
+
+The upload package is `extension/store/recipe-buddy-0.1.0.zip`. Listing text, permission disclosures and reviewer instructions are in `extension/store/listing.md`; store images are in `extension/store/assets/`. Upload and review submission are pending the account owner's Chrome Web Store developer registration payment.

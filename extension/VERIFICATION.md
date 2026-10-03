@@ -10,6 +10,14 @@
 - Popup, browser suggestion and editor renders were inspected, including the 390px editor and a check for horizontal overflow. Screenshots and the browser report are under `test-results/extension/` (ignored by Git).
 - Complete metadata imports and saving the original were verified with the Groq key disabled. Automatic app translations remain pending without that key, as in the existing app.
 
-Not yet verified: live deployment, Chrome Web Store installation, real Google OAuth (disabled in the local fixture), and recipe coverage across arbitrary publishers. Ingredient lines remain verbatim in the ingredient-name field; ambiguous yields need user review. See README for installation, permissions and limitations.
+Not yet verified: Chrome Web Store installation, real Google OAuth through the draft handoff (disabled in the local fixture), and recipe coverage across arbitrary publishers. Ingredient lines remain verbatim in the ingredient-name field; ambiguous yields need user review. See README for installation, permissions and limitations.
 
-The ZIP at `test-results/recipe-buddy-extension.zip` contains the manifest, bundled local scripts/styles, popup and icons. Extract it and choose the extracted folder with **Load unpacked**, or load the repository's `extension/` folder directly. The live Recipe Buddy destination needs the new app import route deployed before it can receive these drafts.
+The ZIP at `test-results/recipe-buddy-extension.zip` contains the manifest, bundled local scripts/styles, popup and icons. Extract it and choose the extracted folder with **Load unpacked**, or load the repository's `extension/` folder directly. The store submission package is `extension/store/recipe-buddy-0.1.0.zip`, containing only runtime extension files.
+
+## Store release preparation and live verification
+
+- Isolated release checkout: 58 app tests and 6 extension tests passed; TypeScript, ESLint and Vercel production build passed. The release excludes unrelated native-app changes.
+- Deployment `dpl_9S9umBUdZewHtPFcTtf3UXfT3qjM` was promoted to production on October 3, 2026. Public home, import, privacy, login callback and auth-session routes returned 200. The public privacy page includes the extension data-use section.
+- A browser transfer on the canonical live app opened the signed-in editor with the supplied title, servings, ingredient and method. No recipe was saved to production. Screenshot: `test-results/extension/live-import-editor.png`.
+- Store screenshots are opaque RGB at 1280x800, the small promo is 440x280, and the 128px store icon has a 96px mark with transparent padding.
+- No store upload or review submission yet. The signed-in Google account is awaiting the one-time 5 USD developer registration payment in the Codex in-app browser.

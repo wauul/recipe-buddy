@@ -21,6 +21,11 @@ async function main() {
   await sharp(editorScene).composite([{ input: editor, left: 604, top: 99 }]).flatten({ background: '#faf9f5' }).png().toFile(path.join(assets, 'screenshot-02-1280x800.png'));
   const tile = svg(`<rect width="440" height="280" fill="#293c30"/><circle cx="340" cy="225" r="130" fill="#396449"/><rect x="238" y="65" width="152" height="156" rx="10" fill="#faf9f5"/><path d="M258 99H364M258 124H346M258 149H354" stroke="#858d7b" stroke-width="6" stroke-linecap="round"/><rect x="258" y="176" width="109" height="24" rx="5" fill="#396449"/>${text(28, 166, 27, 'Recipe Buddy', '#faf9f5', 700)}${text(28, 204, 16, 'Save what you find.', '#dce4d6')}`, 440, 280);
   await sharp(tile).composite([{ input: await sharp(mark).resize(72, 72).png().toBuffer(), left: 28, top: 51 }]).flatten({ background: '#293c30' }).png().toFile(path.join(assets, 'small-promo-440x280.png'));
+  // Export store screenshots and promo art as opaque RGB PNGs; keep icon alpha.
+  for (const filename of ['screenshot-01-1280x800.png', 'screenshot-02-1280x800.png', 'small-promo-440x280.png']) {
+    const imagePath = path.join(assets, filename);
+    await sharp(await fs.readFile(imagePath)).removeAlpha().png().toFile(imagePath);
+  }
   console.log('Store icon, 2 screenshots, and small promotional tile generated.');
 }
 main().catch((error) => { console.error(error); process.exitCode = 1; });
