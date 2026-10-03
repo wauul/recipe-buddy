@@ -6,7 +6,7 @@ Summary: Find recipes while browsing and add them to your Recipe Buddy collectio
 
 Language: English
 
-Suggested category: Productivity (choose the closest available recipe or lifestyle category if the dashboard offers it).
+Category: Lifestyle > Home (Maison in the French dashboard).
 
 Distribution: Public, free, all supported regions. Desktop Chrome only.
 
@@ -68,6 +68,12 @@ Complete structured imports do not require an AI extraction request. URL fallbac
 
 ## Submission status
 
-Package, listing and store assets are ready. The app import route and extension privacy disclosures were deployed to https://recipe-buddy-wauul.vercel.app on October 3, 2026 (deployment dpl_9S9umBUdZewHtPFcTtf3UXfT3qjM). The live browser transfer populated the signed-in editor without saving a production recipe. No developer-dashboard upload or review submission has been completed: the signed-in developer account still requires its one-time $5 registration payment. The registration page is open in the Codex in-app browser for the account owner to complete.
+Submitted to the Chrome Web Store on October 3, 2026 at approximately 13:55 Europe/Paris under publisher Wauul. Version 0.1.0, extension ID `elmaplfpfkofcjainecbadgaldhpjooh`. Google confirmed receipt and the dashboard shows Pending review (En attente d'examen). Automatic publication after approval is enabled; distribution is free, public, and all supported regions. It is not publicly installable until Google approves it. Broad HTTPS access for automatic detection may require additional review time.
+
+Dashboard: https://chrome.google.com/u/1/webstore/devconsole/5684b4d1-782e-472d-93a2-7a35af14aa87/elmaplfpfkofcjainecbadgaldhpjooh/edit/status
+
+Upload ZIP SHA256: `00572C990E476C2B1F58285665E2B77C97BE84571BE8E7940B7F4DCB32AF964B`.
+
+The app import route and privacy disclosures are live at https://recipe-buddy-wauul.vercel.app (deployment `dpl_9S9umBUdZewHtPFcTtf3UXfT3qjM`). Store listing, two screenshots, store icon, small promotional tile, permissions, data disclosures, and reviewer instructions were saved before submission. Reviewer access uses ordinary free signup; no private account credentials were supplied. Local proof: `test-results/chrome-store-submitted.png`.
 
 Official requirements: https://developer.chrome.com/docs/webstore/publish/ and https://developer.chrome.com/docs/webstore/images

@@ -20,7 +20,7 @@ The default live app address supports extension imports as of October 3, 2026. F
 - Suggestions can be dismissed for the current page or turned off in the popup. The toolbar reader still works. Chrome's site-access controls can also restrict automatic detection to selected websites or on-click access.
 - Detection runs locally; no AI calls or server page requests occur during browsing. Opening the popup may load the publisher's recipe image with no referrer. App analytics and recipe processing follow the app's existing behavior after import.
 - Supports top-level HTTPS pages, dynamic metadata and client-side navigation, up to 20 recipes per page. Chrome internal pages, the Web Store, HTTP pages and embedded frames are unavailable. Malformed/incomplete/oversized metadata falls back to URL import rather than guessing missing ingredients or steps. Metadata linked exclusively through `@id` references is not resolved in this version.
-- Desktop Chrome only. The extension has not been submitted to the Chrome Web Store.
+- Desktop Chrome only. Version 0.1.0 has been submitted to the Chrome Web Store and is awaiting review.
 
 ## Permissions
 
@@ -43,4 +43,4 @@ Official references: [content scripts](https://developer.chrome.com/docs/extensi
 
 ## Chrome Web Store release
 
-The upload package is `extension/store/recipe-buddy-0.1.0.zip`. Listing text, permission disclosures and reviewer instructions are in `extension/store/listing.md`; store images are in `extension/store/assets/`. Upload and review submission are pending the account owner's Chrome Web Store developer registration payment.
+The upload package is `extension/store/recipe-buddy-0.1.0.zip`. Listing text, permission disclosures and reviewer instructions are in `extension/store/listing.md`; store images are in `extension/store/assets/`. Version 0.1.0 was submitted under publisher Wauul on October 3, 2026 (extension ID `elmaplfpfkofcjainecbadgaldhpjooh`). Google review is pending; automatic publication after approval is enabled.
